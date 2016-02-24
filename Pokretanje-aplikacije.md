@@ -10,7 +10,7 @@ Sve aplikacije u okviru repozitorijuma potrebno je pokrenuti na različitim port
 
 #####Podešavanje baze
 U Microsft Managment studio programu potrebno je kreirati baze za aplikacije Prodavac, Banka prodavca, Banka kupca i Centar za platne kartice. Tabele i relacije u bazi za projekat Prodavac kreiraće se nakon pokretanja projekta, a tabele i relacije za projekte Banka prodavca, Banka kupca i Centar za platne kartice kreiraće se izvršavanjem sql skripti do kojih se može doći u daljem opisu pokretanja ovih projekata.
-Nakon kreiranja tabela i relacija ovih baza potrebno je ubaciti inicijalne podatke da bi aplikacija funckionisala. Kada se kreiraju baze i tabele potrebno je ubaciti testne podatke da bi se projekat mogao testirati.
+Nakon kreiranja tabela i relacija ovih baza potrebno je ubaciti inicijalne podatke da bi aplikacija funckionisala.
 #####Pokretanje serverskih aplikacija
 Za pokretanje aplikacije Prodavac koja je implementirana u Java Spring framework-u potrebno je importovati projekat koji se nalazi u direktorijumu MerchantWS pomoću Eclipse radnog okruženja. Nakon uspešnog importovanja projekta potrebno je uočiti xml dokument _business-config_ u je potrebno promeniti odgovarajuće podatke za bazu koja je namenjena ovom projektu. Kada se iskonfigurišu podaci za bazu potrebno je desnim klikom miša na projekat pronaći opciju _run configurations_ i postaviti odgovarajuća podešavanja za pokretanje projekta. 
 
